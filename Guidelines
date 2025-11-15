@@ -1,0 +1,52 @@
+
+Guidelines for Tomorrow’s Preliminary Contest
+Venue: Room 401, Multipurpose Building, IT Incubator, CUET
+Reporting Time: Before 2:30 PM
+Participants arriving after 2:30 PM will not be allowed to take part in the contest.
+
+General Instructions
+All team members must be present at the venue before the reporting time.
+Every participant should bring their own laptop as a backup.
+However, laptops may only be used if explicit permission is granted during the contest.
+
+Contest Environment
+Each team will be provided two PCs.
+The operating system on all machines will be Ubuntu.
+Both PC screens will be recorded throughout the contest.
+If the recording is missing at any moment, the team may be penalized.
+If any issue arises regarding the recording, contestants must immediately inform the volunteers.
+The following IDEs/editors will be available:
+CodeBlocks
+Sublime Text
+Visual Studio Code
+Contestants are not allowed to install or use any IDE or text editor other than the ones provided.
+Permitted extensions:
+VS Code: CPH (Competitive Programming Helper)
+Sublime Text: CPP Fast Olympic
+Contestants must check the proper functioning of their PC, keyboard, and mouse before the contest begins.
+Participants may bring their own peripherals (keyboard, mouse, etc.).
+
+Allowed Websites
+Contestants are allowed to access only the following websites during the contest:
+geeksforgeeks.org
+cplusplus.com
+cppreference.com
+python.org/doc/
+youkn0wwho.academy/topic-list
+codeforces.com
+Only Codeforces blogs may be accessed; all other sections are prohibited.
+cp-algorithms.com
+shafaetsplanet.com
+github.com
+Only repositories created before the contest may be viewed.
+GitHub Copilot, cloning, pull requests, or any additional actions are strictly forbidden.
+The links to all allowed websites will be provided on each PC so that contestants can access them directly without searching.
+Use of any other website is strictly prohibited.
+Google search or any other search engine is not allowed under any circumstances.
+
+Additional Rules
+Participants may bring their own code files, with a maximum total size of 5 GB.
+Printed templates or books are allowed but must be submitted to the authorities for inspection before the contest.
+Contest credentials will be distributed before the contest begins.
+All mobile phones and electronic devices must be submitted before the contest starts.
+Possession of any such device during the contest will result in immediate disqualification.
